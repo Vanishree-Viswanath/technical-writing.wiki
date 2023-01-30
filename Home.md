@@ -15,8 +15,8 @@
 * **Browse** is used to browse the places that documents are saved.
 * To save a document press on save icon on **Quick Access Toolbar(QAT)** or press **Ctrl + S** from keyboard or click on file on top left corner and select the place where you want to save the file and click on that place and give a proper name to your file and select what type of file is it and click ok.
 * To close a file just click on the cross mark on the top right corner of the file, or click on file there is a button as close and click on it or you can press **Alt +F4** from keyboard.
-* To navigate within word interface click on F6.
-* On the top left corner there is a toolbar called Quick access tool(QAT)  bar which present only in 2007, 2011, 2013, and 2016.
+* To navigate within word interface click on **F6.**
+* On the top left corner there is a toolbar called **Quick access tool(QAT)**  bar which present only in **2007, 2011, 2013, and 2016.**
 * Below QAT there are tabs such as **Home, Insert, Design, Layout, References, Mailings, Review and View.** Each tab contains different options on the ribbon.
 * If you want to use maximum space of word interface **double click on Home tab** it hides the ribbon and if you double click on the home tab the ribbon unhide.
 * Below is the status bar it shows the page which you are working on , count of words, and language you are using.

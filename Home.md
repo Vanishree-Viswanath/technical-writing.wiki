@@ -24,5 +24,5 @@
 * Beside the zoom bar there are icons such as **Print Layout, Full screen reading, Web layout, Outline, and Draft.**
 * When you click on **Full screen reading** icon, you can’t edit the document its only available for reading.
 * When you want to print the document use **Print Layout.**
-* When you click on **Web Layout**it displays document as in webpage.
+* When you click on **Web Layout** it displays document as in webpage.
 

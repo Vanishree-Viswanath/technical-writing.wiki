@@ -7,3 +7,9 @@
 | Ctrl + S | Saves the document with given name |
 | Alt +F4  | Closes the document |
 | F6       | Navigate inside word interface |
+
+## **Table of Contents**
+
+1. [My Topic Title](#My-Topic-Title)
+2. [My Topic Subtitle](#My-Topic-Subtitle)
+

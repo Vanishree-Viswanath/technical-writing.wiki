@@ -8,7 +8,6 @@
 | Alt +F4  | Closes the document |
 | F6       | Navigate inside word interface |
 
-![](C:\Users\vanishree\Pictures\Screenshots\Screenshot (31).png)
 
 ## **Table of Contents**
 

@@ -12,7 +12,7 @@
 
 ## **Table of Contents**
 
-1. [My Topic Title](#My-Topic-Title)
-2. [My Topic Subtitle](#My-Topic-Subtitle)
+1. [My Topic Title](#Short-cut-keys-for-MS-Word)
+2. [My Topic Subtitle](#Table-of-Contents)
 
 

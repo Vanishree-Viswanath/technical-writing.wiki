@@ -1,9 +1,9 @@
 **# Welcome to the technical-writing wiki!**
 
-FILE Tab
+**# FILE Tab**
 * Go to **start** button search for **MS Word** click on it.
 * It opens the interface, on left it will show the recently opened document and on right it shows different variety of templates which can be used for different purpose. 
-* Select the **Blank Document **template and click on it.
+* Select the **Blank Document** template and click on it.
 * Opens a blank document named **Document 1.**
 * To create a new document press **Ctrl + N** or you can click on file and select new document.
 * To open an existing document click on File and select Open it will show five different options such as **Recent, OneDrive, ThisPc, Add a Place and Browse.**

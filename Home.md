@@ -22,7 +22,7 @@
 * Below is the status bar it shows the page which you are working on , count of words, and language you are using.
 * On the right bottom corner there is a zoom bar where you can zoom in and zoom out to se e the text.
 * Beside the zoom bar there are icons such as **Print Layout, Full screen reading, Web layout, Outline, and Draft.**
-* When you click on **Full screen reading **icon, you can’t edit the document its only available for reading.
+* When you click on **Full screen reading** icon, you can’t edit the document its only available for reading.
 * When you want to print the document use **Print Layout.**
-* When you click on **Web Layout **it displays document as in webpage.
+* When you click on **Web Layout**it displays document as in webpage.
 
